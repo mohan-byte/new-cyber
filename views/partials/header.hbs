@@ -1,0 +1,21 @@
+{{! views/partials/header.hbs }}
+<header class="header">
+    <div class="container">
+        <nav class="navbar">
+            <a href="/" class="logo gradient-text">PRO-XSS</a>
+            <div class="nav-links">
+                <a href="/products">Products</a>
+                <a href="/labs">Labs</a>
+            </div>
+             <div class="auth-links">
+                {{#if user}}
+                    <a href="#">Welcome, {{user.username}}</a>
+                    <a href="/auth/logout" class="btn">Logout</a>
+                {{else}}
+                    <a href="/login">Login</a>
+                    <a href="/register" class="btn">Register</a>
+                {{/if}}
+            </div>
+        </nav>
+    </div>
+</header>
